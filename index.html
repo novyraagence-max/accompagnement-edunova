@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EduNova Academy · Programme d'accompagnement</title>
+  <meta name="claude:search" content="Page de vente d'une académie en ligne qui propose neuf formations au digital et deux formules, Standard et Premium, payées en FCFA avec des lives chaque semaine. On y parcourt et filtre les formations, on ouvre leur fiche, on compare les formules dans un tableau et on s'inscrit via un formulaire. Style landing page sombre noir violacé avec halos violets, contours bleu électrique et boutons orange.">
+  <link rel="artifact-thumbnail" href="img/thumb.png">
+  <meta name="description" content="EduNova Academy : 9 formations pratiques (UGC IA, vidéos IA, CapCut, tunnels de vente, produits digitaux, YouTube, TikTok, WhatsApp Business, Meta Ads) et un accompagnement avec lives chaque semaine. Formules Standard et Premium.">
+  <meta name="theme-color" content="#0F011D">
+  <meta property="og:title" content="EduNova Academy · Apprendre aujourd'hui, réussir demain">
+  <meta property="og:description" content="Jusqu'à 9 formations et 3 à 4 lives par semaine pour lancer ton activité en ligne.">
+  <meta property="og:image" content="img/thumb.png">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,600;0,700;0,800;1,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <!-- Bandeau webinaire -->
+  <div class="topbar" role="region" aria-label="Webinaire">
+    <div class="container topbar__inner">
+      <span class="topbar__dot" aria-hidden="true"></span>
+      <p class="topbar__text"><strong>Webinaire gratuit le 18 décembre</strong><span class="hide-sm"> · Les places pour l'accompagnement sont limitées</span></p>
+      <p class="topbar__count" id="countdown" aria-live="off"></p>
+    </div>
+  </div>
+
+  <!-- En-tête -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#" class="brand" aria-label="EduNova Academy, accueil">
+        <img src="img/logo-mark.png" alt="" width="48" height="40">
+        <span class="brand__name"><span class="brand__edu">Edu</span><span class="brand__nova">Nova</span><small>Academy</small></span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Navigation principale">
+        <a href="#formations">Formations</a>
+        <a href="#programme">Le programme</a>
+        <a href="#tarifs">Formules</a>
+        <a href="#mentor">Ton mentor</a>
+        <a href="#faq">FAQ</a>
+        <a href="#tarifs" class="btn btn--primary nav__cta">Rejoindre le programme</a>
+      </nav>
+      <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero__rings" aria-hidden="true"></div>
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow">Programme d'accompagnement · Standard ou Premium</p>
+          <h1>Lance ton activité en ligne avec <span class="rotator" aria-hidden="true"><span class="rotator__word" id="rotWord">l'UGC IA</span></span><span class="sr-only">l'UGC IA, YouTube, TikTok, WhatsApp, Meta Ads, CapCut et tes produits digitaux</span></h1>
+          <p class="hero__lead"><strong class="hero__strong">Accompagné pas à pas.</strong> Jusqu'à 9 formations pratiques pour créer des vidéos avec l'IA, monter tes contenus, vendre sur WhatsApp, lancer tes publicités et tes produits digitaux. Avec des lives chaque semaine pour avancer avec ton mentor.</p>
+          <div class="hero__actions">
+            <a href="#tarifs" class="btn btn--primary btn--lg btn--shine">Choisir ma formule</a>
+            <a href="#formations" class="btn btn--ghost btn--lg">Voir les formations</a>
+          </div>
+          <ul class="hero__chips" aria-label="Points clés">
+            <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Jusqu'à 9 formations</li>
+            <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>3 à 4 lives par semaine</li>
+            <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Paiement en FCFA</li>
+          </ul>
+        </div>
+        <div class="hero__visual">
+          <div class="hero__photo">
+            <img src="img/mentor.webp" alt="L'avatar d'EduNova Academy, bras croisés, casquette et sweat EduNova" width="900" height="1082" fetchpriority="high">
+          </div>
+          <div class="float-card float-card--a">
+            <span class="float-card__num">9</span>
+            <span class="float-card__label">formations<br>au catalogue</span>
+          </div>
+          <div class="float-card float-card--b">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m22 8-6 4 6 4V8Z"/><rect x="2" y="6" width="14" height="12" rx="2"/></svg>
+            <span>Lives chaque<br>semaine</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chiffres -->
+    <section class="stats" aria-label="Le programme en chiffres">
+      <div class="container stats__grid">
+        <div><strong data-count="9">9</strong><span>formations au catalogue</span></div>
+        <div><strong data-count="139" data-suffix="+">139+</strong><span>leçons vidéo</span></div>
+        <div><strong>3 à 4</strong><span>lives par semaine</span></div>
+        <div><strong data-count="100" data-suffix="%">100%</strong><span>en ligne, à ton rythme</span></div>
+      </div>
+    </section>
+
+    <!-- Bandeau défilant -->
+    <section class="marquee" aria-label="Ce que tu vas apprendre">
+      <p class="marquee__title">Ce que tu vas apprendre</p>
+      <div class="marquee__viewport">
+        <ul class="marquee__track"><li>Vidéos UGC avec l'IA</li><li>Vidéos publicitaires IA</li><li>Montage CapCut PC</li><li>Tunnels de vente</li><li>Produits digitaux</li><li>Chaîne YouTube faceless</li><li>Compte TikTok faceless</li><li>Ventes sur WhatsApp Business</li><li>Publicités Meta Ads</li></ul>
+        <ul class="marquee__track" aria-hidden="true"><li>Vidéos UGC avec l'IA</li><li>Vidéos publicitaires IA</li><li>Montage CapCut PC</li><li>Tunnels de vente</li><li>Produits digitaux</li><li>Chaîne YouTube faceless</li><li>Compte TikTok faceless</li><li>Ventes sur WhatsApp Business</li><li>Publicités Meta Ads</li></ul>
+      </div>
+    </section>
+
+    <!-- Pour toi / pas pour toi -->
+    <section class="section" id="pour-qui">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Pour qui ?</p>
+          <h2>Est-ce que ce programme est fait pour toi ?</h2>
+        </div>
+        <div class="fit">
+          <div class="fit__col fit__col--yes">
+            <h3><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/></svg>C'est pour toi si :</h3>
+            <ul>
+              <li>Tu veux lancer une activité en ligne depuis ton téléphone ou ton PC</li>
+              <li>Tu préfères créer du contenu sans montrer ton visage</li>
+              <li>Tu pars de zéro et tu veux un plan clair, étape par étape</li>
+              <li>Tu es prêt à pratiquer et à venir aux lives chaque semaine</li>
+            </ul>
+          </div>
+          <div class="fit__col fit__col--no">
+            <h3><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6M9 9l6 6"/></svg>Ce n'est pas pour toi si :</h3>
+            <ul>
+              <li>Tu cherches un gain rapide sans effort</li>
+              <li>Tu ne peux pas consacrer quelques heures par semaine</li>
+              <li>Tu veux seulement regarder des vidéos sans appliquer</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Formations -->
+    <section class="section" id="formations">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Les formations</p>
+          <h2>9 formations pour lancer ton activité</h2>
+          <p class="section__lead">5 formations dans la formule Standard, les 9 dans la formule Premium. D'autres formations arrivent au fur et à mesure.</p>
+        </div>
+
+        <div class="filters" role="tablist" aria-label="Filtrer les formations">
+          <button class="filter is-active" role="tab" aria-selected="true" data-filter="all">Toutes <span class="filter__n" id="nAll"></span></button>
+          <button class="filter" role="tab" aria-selected="false" data-filter="standard">Incluses dans Standard <span class="filter__n" id="nStd"></span></button>
+          <button class="filter" role="tab" aria-selected="false" data-filter="premium">Exclusives Premium <span class="filter__n" id="nPrem"></span></button>
+        </div>
+
+        <div class="courses" id="courses" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Programme -->
+    <section class="section" id="programme">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Le programme</p>
+          <h2>Comment se passe l'accompagnement</h2>
+        </div>
+        <ol class="steps">
+          <li class="step">
+            <span class="step__n">1</span>
+            <div><h3>Tu choisis ta formule</h3>
+            <p>Standard ou Premium, payée en FCFA via un lien sécurisé.</p></div>
+          </li>
+          <li class="step">
+            <span class="step__n">2</span>
+            <div><h3>Tu reçois tes accès</h3>
+            <p>Tes formations et le groupe privé des membres sur WhatsApp.</p></div>
+          </li>
+          <li class="step">
+            <span class="step__n">3</span>
+            <div><h3>Tu suis les lives</h3>
+            <p>3 ou 4 lives par semaine pour poser tes questions et avancer.</p></div>
+          </li>
+          <li class="step">
+            <span class="step__n">4</span>
+            <div><h3>Tu lances ton activité</h3>
+            <p>Chaîne, compte, tunnel, pub ou produit : ton projet est en ligne.</p></div>
+          </li>
+        </ol>
+
+        <div class="included">
+          <h3>Inclus dans les deux formules</h3>
+          <ul class="included__list">
+            <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Des lives chaque semaine avec ton mentor</li>
+            <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Le groupe privé des membres</li>
+            <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Un plan d'action adapté à ton projet</li>
+            <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Les ressources, modèles et outils utilisés</li>
+            <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Un suivi direct pendant ton accompagnement</li>
+            <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Paiement unique, sans abonnement caché</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Formules -->
+    <section class="section" id="tarifs">
+      <div class="hero__rings hero__rings--soft" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Formules</p>
+          <h2>Standard ou Premium : choisis ton niveau</h2>
+          <p class="section__lead">Deux formules différentes : le nombre de formations, la durée d'accompagnement et le nombre de lives changent.</p>
+        </div>
+
+        <div class="plans">
+          <article class="plan">
+            <p class="plan__tier">Standard</p>
+            <h3 class="plan__name">Les compétences essentielles</h3>
+            <p class="plan__price"><span class="plan__amount">30 000</span> <span class="plan__cur">FCFA</span></p>
+            <p class="plan__note">Paiement unique · 1 mois d'accompagnement</p>
+            <ul class="plan__kpis">
+              <li><strong>5</strong><span>formations</span></li>
+              <li><strong>3</strong><span>lives / semaine</span></li>
+              <li><strong>1</strong><span>mois de suivi</span></li>
+            </ul>
+            <ul class="plan__list">
+              <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><span>UGC IA, vidéos IA, CapCut PC, tunnels de vente et produits digitaux</span></li>
+              <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Groupe privé des membres</li>
+              <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Plan d'action et ressources</li>
+            </ul>
+            <button class="btn btn--outline btn--block" data-plan="standard">Choisir Standard</button>
+          </article>
+
+          <article class="plan plan--featured"><span class="plan__glow" aria-hidden="true"></span>
+            <span class="plan__badge">Le plus complet</span>
+            <p class="plan__tier plan__tier--premium">Premium</p>
+            <h3 class="plan__name">Tout le catalogue, plus de lives</h3>
+            <p class="plan__price"><span class="plan__amount">50 000</span> <span class="plan__cur">FCFA</span></p>
+            <p class="plan__note">Paiement unique · 2 mois d'accompagnement</p>
+            <ul class="plan__kpis">
+              <li><strong>9</strong><span>formations</span></li>
+              <li><strong>4</strong><span>lives / semaine</span></li>
+              <li><strong>2</strong><span>mois de suivi</span></li>
+            </ul>
+            <ul class="plan__list">
+              <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><span>Les 5 formations Standard</span></li>
+              <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><span><strong>+ 4 exclusives :</strong> YouTube, TikTok, WhatsApp Business, Meta Ads</span></li>
+              <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Groupe privé, plan d'action et ressources</li>
+            </ul>
+            <button class="btn btn--primary btn--block" data-plan="premium">Choisir Premium</button>
+          </article>
+        </div>
+
+        <!-- Tableau comparatif -->
+        <div class="compare">
+          <h3 class="compare__title">Comparer les formules</h3>
+          <div class="compare__scroll">
+            <table class="compare__table">
+              <thead>
+                <tr><th scope="col">Ce qui est inclus</th><th scope="col">Standard</th><th scope="col" class="is-premium">Premium</th></tr>
+              </thead>
+              <tbody id="compareBody">
+                <tr><th scope="row">Prix</th><td>30 000 FCFA</td><td class="is-premium">50 000 FCFA</td></tr>
+                <tr><th scope="row">Accompagnement</th><td>1 mois</td><td class="is-premium">2 mois</td></tr>
+                <tr><th scope="row">Lives par semaine</th><td>3</td><td class="is-premium">4</td></tr>
+                <tr><th scope="row">Formations incluses</th><td>5</td><td class="is-premium">9</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <p class="plans__secure"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>Paiement sécurisé · Mobile Money et carte bancaire</p>
+      </div>
+    </section>
+
+    <!-- Mentor -->
+    <section class="section" id="mentor">
+      <div class="container mentor">
+        <div class="mentor__photo">
+          <img src="img/mentor-real.webp" alt="Portrait du fondateur d'EduNova Academy, en pull bordeaux et lunettes" loading="lazy" width="828" height="1250">
+        </div>
+        <div class="mentor__copy">
+          <p class="eyebrow">Ton mentor</p>
+          <h2>Apprendre aujourd'hui, <span class="hl-dark">réussir demain</span>.</h2>
+          <p>J'ai créé EduNova Academy pour une raison simple : rendre les compétences du digital accessibles à tous, depuis l'Afrique, avec des méthodes concrètes et des outils que tu peux utiliser dès aujourd'hui.</p>
+          <p>Dans ce programme, je ne te laisse pas seul face à des vidéos. On se retrouve en live chaque semaine, on choisit l'activité qui te correspond, et je t'accompagne jusqu'à sa mise en ligne.</p>
+          <ul class="mentor__points">
+            <li><strong>Méthodes testées</strong><span>sur YouTube, TikTok, WhatsApp et la publicité en ligne</span></li>
+            <li><strong>Pensé pour l'Afrique</strong><span>outils, paiements et exemples adaptés</span></li>
+            <li><strong>Présent en live</strong><span>3 à 4 fois par semaine selon ta formule</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="container container--narrow">
+        <div class="section__head">
+          <p class="eyebrow">FAQ</p>
+          <h2>Questions fréquentes</h2>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>Quelle est la différence entre Standard et Premium ?</summary>
+            <p>Standard (30 000 FCFA) comprend 5 formations, 1 mois d'accompagnement et 3 lives par semaine. Premium (50 000 FCFA) comprend les 9 formations, 2 mois d'accompagnement et 4 lives par semaine.</p>
+          </details>
+          <details>
+            <summary>Quelles formations sont dans la formule Standard ?</summary>
+            <p>UGC ultra-réalistes avec l'IA, Créateur IA (vidéos IA), montage CapCut PC, tunnels de vente et produits digitaux. YouTube, TikTok, WhatsApp Business et Meta Ads sont réservées à Premium.</p>
+          </details>
+          <details>
+            <summary>Comment se passe le paiement ?</summary>
+            <p>Tu cliques sur la formule de ton choix, tu remplis tes coordonnées, puis tu es redirigé vers un lien de paiement sécurisé (Mobile Money ou carte bancaire). Le montant est en FCFA et se paie en une seule fois.</p>
+          </details>
+          <details>
+            <summary>Quand est-ce que je reçois mes accès ?</summary>
+            <p>Dès que ton paiement est confirmé, tu reçois tes accès aux formations et le lien du groupe privé par WhatsApp ou par e-mail.</p>
+          </details>
+          <details>
+            <summary>J'ai seulement un téléphone, est-ce que ça suffit ?</summary>
+            <p>Pour la plupart des formations, oui. La formation CapCut PC demande un ordinateur.</p>
+          </details>
+          <details>
+            <summary>D'autres formations vont-elles arriver ?</summary>
+            <p>Oui, le catalogue s'agrandit au fur et à mesure. Chaque nouvelle formation est annoncée dans le groupe privé, avec la formule qui y donne accès.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA final -->
+    <section class="cta">
+      <div class="container cta__inner">
+        <div>
+          <h2>Prêt à lancer ton activité en ligne ?</h2>
+          <p>Choisis ta formule et retrouve ton mentor en live dès cette semaine.</p>
+        </div>
+        <div class="cta__actions">
+          <a href="#tarifs" class="btn btn--primary btn--lg">Rejoindre le programme</a>
+          <a href="#" class="btn btn--ghost btn--lg js-whatsapp">Poser une question</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <a href="#" class="brand" aria-label="EduNova Academy, accueil">
+          <img src="img/logo-mark.png" alt="" width="48" height="40">
+          <span class="brand__name"><span class="brand__edu">Edu</span><span class="brand__nova">Nova</span><small>Academy</small></span>
+        </a>
+        <p class="footer__tag">Apprendre aujourd'hui, réussir demain.</p>
+      </div>
+      <nav aria-label="Liens du pied de page" class="footer__links">
+        <a href="#formations">Formations</a>
+        <a href="#programme">Le programme</a>
+        <a href="#tarifs">Formules</a>
+        <a href="#faq">FAQ</a>
+        <a href="#" class="js-whatsapp">Contact WhatsApp</a>
+      </nav>
+    </div>
+    <div class="container footer__bottom">
+      <p>© <span id="year">2026</span> EduNova Academy. Tous droits réservés.</p>
+      <p class="footer__disclaimer">Les résultats dépendent du travail et de l'implication de chacun. Aucun revenu n'est garanti.</p>
+    </div>
+  </footer>
+
+  <!-- Barre CTA mobile -->
+  <div class="mobile-cta" id="mobileCta" aria-hidden="true">
+    <div><strong>Dès 30 000 FCFA</strong><span>Lives chaque semaine</span></div>
+    <a href="#tarifs" class="btn btn--primary" tabindex="-1">Rejoindre</a>
+  </div>
+
+  <!-- Bouton WhatsApp -->
+  <a href="#" class="wa-float js-whatsapp" aria-label="Nous écrire sur WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.5 1.9 1 .9 1.9 1.2 2.2 1.3.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.4.2.5.3.1.2.1.6-.1 1.1z"/></svg>
+  </a>
+
+  <!-- Fiche d'une formation -->
+  <div class="modal" id="courseModal" role="dialog" aria-modal="true" aria-labelledby="cmTitle" hidden>
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__panel modal__panel--course" role="document">
+      <button class="modal__close" data-close aria-label="Fermer">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+      <div class="cm">
+        <div class="cm__img"><img id="cmImg" src="" alt="" width="640" height="640"></div>
+        <div class="cm__body">
+          <div class="course__top"><span class="tag" id="cmTag"></span><span class="fbadge" id="cmBadge"></span></div>
+          <h2 id="cmTitle"></h2>
+          <p class="cm__hook" id="cmHook"></p>
+          <p class="cm__desc" id="cmDesc"></p>
+          <ul class="course__meta" id="cmMeta"></ul>
+          <p class="cm__avail" id="cmAvail"></p>
+          <div class="cm__actions" id="cmActions"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal d'inscription -->
+  <div class="modal" id="checkout" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle" hidden>
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__panel" role="document">
+      <button class="modal__close" data-close aria-label="Fermer">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+
+      <div id="checkoutForm">
+        <p class="eyebrow">Inscription</p>
+        <h2 id="checkoutTitle">Finalise ton inscription</h2>
+        <div class="summary">
+          <div><span class="summary__label">Formule</span><strong id="sumPlan">Premium</strong><span class="summary__sub" id="sumSub"></span></div>
+          <div class="summary__price"><strong id="sumPrice">50 000</strong> FCFA</div>
+        </div>
+        <form id="signupForm" novalidate>
+          <div class="field">
+            <label for="fName">Nom complet</label>
+            <input id="fName" name="name" type="text" autocomplete="name" required>
+            <p class="field__error" id="fNameErr" role="alert"></p>
+          </div>
+          <div class="field">
+            <label for="fPhone">Numéro WhatsApp</label>
+            <input id="fPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+242 05 000 00 00" required aria-describedby="fPhoneHelp">
+            <p class="field__help" id="fPhoneHelp">Avec l'indicatif du pays. Tes accès seront envoyés ici.</p>
+            <p class="field__error" id="fPhoneErr" role="alert"></p>
+          </div>
+          <div class="field">
+            <label for="fEmail">E-mail <span class="optional">(facultatif)</span></label>
+            <input id="fEmail" name="email" type="email" autocomplete="email">
+            <p class="field__error" id="fEmailErr" role="alert"></p>
+          </div>
+          <div class="field">
+            <label for="fCountry">Pays</label>
+            <select id="fCountry" name="country">
+              <option>Côte d'Ivoire</option><option>Sénégal</option><option>Bénin</option><option>Togo</option>
+              <option>Burkina Faso</option><option>Mali</option><option>Niger</option><option>Cameroun</option>
+              <option>Gabon</option><option selected>Congo</option><option>Guinée</option><option>Autre</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn--primary btn--block btn--lg" id="payBtn">Continuer vers le paiement</button>
+          <p class="form__secure"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>Tu seras redirigé vers une page de paiement sécurisée.</p>
+        </form>
+      </div>
+
+      <div id="checkoutDone" hidden>
+        <div class="done__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></div>
+        <h2 tabindex="-1" id="doneTitle">Inscription enregistrée</h2>
+        <p id="doneText">Le lien de paiement n'est pas encore activé. Contacte-nous sur WhatsApp pour finaliser ton inscription.</p>
+        <a href="#" class="btn btn--primary btn--block" id="doneWa">Finaliser sur WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
