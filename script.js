@@ -7,8 +7,8 @@ const CONFIG = {
 
   // Tes liens de paiement (Chariow, Moneroo, PayDunya, CinetPay, FedaPay, Stripe...)
   paymentLinks: {
-    standard: "",
-    premium: "",
+    standard: "https://jpxvvhiv.mychariow.market/prd_1xvg9ea9/checkout",
+    premium: "https://jpxvvhiv.mychariow.market/prd_6ug8xf53/checkout",
   },
 
   // Date et heure du webinaire gratuit (heure GMT, adapte si besoin)
